@@ -80,42 +80,47 @@
 
 ### Step 2 · 安装全局 Skills（按需加载机制，平时零干扰）
 
-Antigravity 会自动扫描全局目录（macOS/Linux 为 `~/.gemini/config/skills/`，Windows 为 `%USERPROFILE%\.gemini\config\skills\`）。日常只注入名称和简短描述，只有命中对应任务时才加载完整规范。
+Antigravity 会自动扫描全局目录（macOS/Linux 为 `~/.gemini/config/skills/`，Windows 为 `%USERPROFILE%\.gemini\config\skills\`）。日常只注入名称和简短描述，只有命中对应任务时才加载完整规范。安装完成后**新开一个对话**（或在 `agy` CLI 中运行 `/skills reload`）即可生效。
 
 > [!IMPORTANT]
 > 请注意 `anthropics/skills` 仓库根目录没有统一 MIT 协议，其中 `skills/docx`、`skills/pdf`、`skills/pptx`、`skills/xlsx` 各自包含独立的 `LICENSE.txt` 条款，拉取使用前请先阅读对应目录内的许可说明。
 
 <details>
-<summary><strong>macOS / Linux 一键安装命令（点击展开）</strong></summary>
+<summary><strong>macOS / Linux 一键安装 / 更新命令（点击展开）</strong></summary>
 
 ```bash
+rm -rf /tmp/agy-skills-setup
 mkdir -p ~/.gemini/config/skills /tmp/agy-skills-setup && cd /tmp/agy-skills-setup
 
 # 1. 前端审美知识库 ui-ux-pro-max
 git clone --depth 1 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+rm -rf ~/.gemini/config/skills/ui-ux-pro-max
 cp -R ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max ~/.gemini/config/skills/
 
-# 2. Anthropic Document Skills（不需要的格式可从 sparse-checkout 中删掉）
+# 2. Anthropic Document Skills（不需要的格式可从 sparse-checkout 和复制列表中删掉）
 git clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills.git anthropic-skills
 cd anthropic-skills && git sparse-checkout set skills/docx skills/pdf skills/pptx skills/xlsx
+rm -rf ~/.gemini/config/skills/docx ~/.gemini/config/skills/pdf ~/.gemini/config/skills/pptx ~/.gemini/config/skills/xlsx
 cp -R skills/docx skills/pdf skills/pptx skills/xlsx ~/.gemini/config/skills/
 
-rm -rf /tmp/agy-skills-setup
+cd ~ && rm -rf /tmp/agy-skills-setup
 ```
 
 </details>
 
 <details>
-<summary><strong>Windows PowerShell 一键安装命令（点击展开）</strong></summary>
+<summary><strong>Windows PowerShell 一键安装 / 更新命令（点击展开）</strong></summary>
 
 ```powershell
 $skillsDir = "$HOME\.gemini\config\skills"
 $tmpDir = "$env:TEMP\agy-skills-setup"
+Remove-Item -Recurse -Force $tmpDir -ErrorAction SilentlyContinue
 New-Item -ItemType Directory -Force -Path $skillsDir, $tmpDir | Out-Null
 Set-Location $tmpDir
 
 # 1. 前端审美知识库 ui-ux-pro-max
 git clone --depth 1 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+Remove-Item -Recurse -Force "$skillsDir\ui-ux-pro-max" -ErrorAction SilentlyContinue
 Copy-Item -Recurse -Force "ui-ux-pro-max-skill\.claude\skills\ui-ux-pro-max" "$skillsDir\ui-ux-pro-max"
 
 # 2. Anthropic Document Skills
@@ -123,6 +128,7 @@ git clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/sk
 Set-Location anthropic-skills
 git sparse-checkout set skills/docx skills/pdf skills/pptx skills/xlsx
 foreach ($s in @("docx", "pdf", "pptx", "xlsx")) {
+  Remove-Item -Recurse -Force "$skillsDir\$s" -ErrorAction SilentlyContinue
   Copy-Item -Recurse -Force "skills\$s" "$skillsDir\$s"
 }
 
@@ -143,10 +149,10 @@ Remove-Item -Recurse -Force $tmpDir
 <details>
 <summary><strong>手动命令行安装 / 卸载与 macOS ParaGravity 安装命令（点击展开）</strong></summary>
 
-**Agy Powertools（从 [GitHub Releases](https://github.com/WhiteBr1ck/agy-powertools/releases) 下载最新 ZIP 解压后在目录内运行）**
+**Agy Powertools（从 [GitHub Releases](https://github.com/WhiteBr1ck/agy-powertools/releases) 下载最新 ZIP 解压后在目录内安装）**
 - **Windows (PowerShell)**：
   - 安装：`powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1`
-  - 卸载：`powershell -NoProfile -ExecutionPolicy Bypass -File .\uninstall.ps1`
+  - 卸载：`powershell -NoProfile -ExecutionPolicy Bypass -File "$HOME\.gemini\config\plugins\agy-powertools\uninstall.ps1"`
 - **macOS / Linux / WSL2**：
   - 安装：`sh ./install.sh`
   - 卸载：`sh ~/.gemini/config/plugins/agy-powertools/uninstall.sh`（加 `--keep-settings` 可保留配置）
@@ -292,7 +298,7 @@ pgrav create acc2 && pgrav launch acc2   # 或 pgrav web 打开网页控制台�
 | **agy-fast** | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | `MIT` | 本地低延迟批量操作 MCP 加速插件 |
 | **Stitch Skills** | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `Apache-2.0` | Google Stitch 设计转代码工作流 |
 | **Obsidian Prism** | [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | `GPL-3.0` | Antigravity 光学主题与 UI 动效美化套件 |
-| **Chinese Localization** | [antigravity-cn-community/Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | `MIT` | 客户端 `app.asar` 社区汉化补丁 |
+| **Antigravity Chinese Localization** | [antigravity-cn-community/Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | `MIT` | 客户端 `app.asar` 社区汉化补丁 |
 | **Antigravity Monitor** | [nextcortex/antigravity-monitor](https://github.com/nextcortex/antigravity-monitor) | `MIT` | 本地配额与用量监控插件 |
 | **Antigravity Usage Monitor** | [yuhuan-dev/antigravity-usage-monitor](https://github.com/yuhuan-dev/antigravity-usage-monitor) | `GPL-3.0` | 实时用量、TPS 与上下文监控插件 |
 
