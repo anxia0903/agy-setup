@@ -173,8 +173,8 @@ pgrav create acc2 && pgrav launch acc2   # 或 pgrav web 打开网页控制台�
 
 | 命令 | 适用端 | 核心原理与适用场景 | 实战示例 |
 | :--- | :--- | :--- | :--- |
-| **`/grill-me`** `[task]` | App · CLI · IDE | **为什么用：**人写需求常默认省略边界条件，AI 靠猜最容易写歪。它会像资深技术主管一样**一次只问 1 个关键问题**并给出推荐选项，先把坑全排完。 | `/grill-me 我想做一个支持多端同步的个人记账工具` |
-| **`/plan`** `[task]` | App · CLI · IDE | **为什么用：**阻止 AI 没看清代码就直接“莽改”。它会先检索代码库、确认影响面，产出一份可审阅的分步 Implementation Plan，你点头后再动手。 | `/plan 重构鉴权中间件，支持 OIDC Token 校验与 JWKS 缓存` |
+| **`/grill-me`** `[task]` | App · CLI · IDE | **为什么用**：人写需求常默认省略边界条件，AI 靠猜最容易写歪。它会像资深技术主管一样**一次只问 1 个关键问题**并给出推荐选项，先把坑全排完。 | `/grill-me 我想做一个支持多端同步的个人记账工具` |
+| **`/plan`** `[task]` | App · CLI · IDE | **为什么用**：阻止 AI 没看清代码就直接“莽改”。它会先检索代码库、确认影响面，产出一份可审阅的分步 Implementation Plan，你点头后再动手。 | `/plan 重构鉴权中间件，支持 OIDC Token 校验与 JWKS 缓存` |
 
 **🔥 黄金起手式**：直接组合输入 **`/plan /grill-me <你的任务>`** —— 先让 Agent 逐个问题烤透需求边界，再直接把对齐后的结论转成可审批执行的实施计划。
 
@@ -184,14 +184,14 @@ pgrav create acc2 && pgrav launch acc2   # 或 pgrav web 打开网页控制台�
 
 | 命令 | 适用端 | 核心原理与适用场景 | 实战示例 |
 | :--- | :--- | :--- | :--- |
-| **`/goal`** `<objective>` | App · CLI · IDE | **为什么用：**普通对话做几步就会停下来问你意见。`/goal` 会让 Agent 保持自治持续推进，直到验证目标真正达成（适合修完所有单测、批量重构、过夜长任务）。 | `/goal 修复所有失败的单元测试，确保 npm test 全部通过` |
-| **`/boost`** `<task>` | App · CLI · IDE *(付费)* | **为什么用：**单路线性思考容易漏掉并发竞态或深层设计漏洞。它启动多代理深度推理，从多个视角交叉推演和验证。 | `/boost 排查 WebSocket 断线重连时偶发的状态竞争 Bug` |
-| **`/swarm`** `<task>` | App · CLI | **为什么用：**把任务拆给具名 Worker 与 Verifier（校验者），在共享消息板实时协作（用 `/swarm board` 或 `Alt+S` 打开实时看板），兼顾并行度与结果核验。 | `/swarm 按模块并行重构 API 客户端并由专人跑全量校验` |
-| **`/teamwork`** `<task>` | App · CLI · IDE *(付费)* | **为什么用：**面向跨天级大型工程、大规模代码迁移和长周期调研，拉起完整的自主协作团队分头推进。 | `/teamwork 将整个后台系统从 Pages Router 迁移到 App Router` |
-| **`/run-workflow`** | App · CLI | **为什么用：**当任务需要按固定流程对几十上百个文件/模块做并发或分阶段流水线处理时，由 Agent 编写并运行 Python 编排脚本。 | `/run-workflow 并发扫描 src/ 下所有接口并汇总缺失鉴权的路由` |
-| **`/browser`** `<task>` | App · CLI · IDE | **为什么用：**改完前端代码光看代码不够，必须真点真看。交给内置浏览器或 Chrome 子代理做交互点击、截图检查与控制台排错。 | `/browser 打开 http://localhost:3000/dashboard 检查图表渲染并截图` |
-| **`/schedule`** `<when> <task>` | App · CLI · IDE | **为什么用：**在当前会话里设置一次性延时提醒或 Cron 定时唤醒，让 Agent 到点自动继续干活。 | `/schedule "0 9 * * 1-5" 执行 git fetch 并汇总待审 PR` |
-| **`/automation`** | App | **为什么用：**和 `/schedule` 不同，它用于创建**长期独立的后台自动化任务**，并在桌面端 Automations 面板集中开关与管理。 | `/automation 每天早上 8 点半汇总项目待办与未解决 Issue` |
+| **`/goal`** `<objective>` | App · CLI · IDE | **为什么用**：普通对话做几步就会停下来问你意见。`/goal` 会让 Agent 保持自治持续推进，直到验证目标真正达成（适合修完所有单测、批量重构、过夜长任务）。 | `/goal 修复所有失败的单元测试，确保 npm test 全部通过` |
+| **`/boost`** `<task>` | App · CLI · IDE *(付费)* | **为什么用**：单路线性思考容易漏掉并发竞态或深层设计漏洞。它启动多代理深度推理，从多个视角交叉推演和验证。 | `/boost 排查 WebSocket 断线重连时偶发的状态竞争 Bug` |
+| **`/swarm`** `<task>` | App · CLI | **为什么用**：把任务拆给具名 Worker 与 Verifier（校验者），在共享消息板实时协作（用 `/swarm board` 或 `Alt+S` 打开实时看板），兼顾并行度与结果核验。 | `/swarm 按模块并行重构 API 客户端并由专人跑全量校验` |
+| **`/teamwork`** `<task>` | App · CLI · IDE *(付费)* | **为什么用**：面向跨天级大型工程、大规模代码迁移和长周期调研，拉起完整的自主协作团队分头推进。 | `/teamwork 将整个后台系统从 Pages Router 迁移到 App Router` |
+| **`/run-workflow`** | App · CLI | **为什么用**：当任务需要按固定流程对几十上百个文件/模块做并发或分阶段流水线处理时，由 Agent 编写并运行 Python 编排脚本。 | `/run-workflow 并发扫描 src/ 下所有接口并汇总缺失鉴权的路由` |
+| **`/browser`** `<task>` | App · CLI · IDE | **为什么用**：改完前端代码光看代码不够，必须真点真看。交给内置浏览器或 Chrome 子代理做交互点击、截图检查与控制台排错。 | `/browser 打开 http://localhost:3000/dashboard 检查图表渲染并截图` |
+| **`/schedule`** `<when> <task>` | App · CLI · IDE | **为什么用**：在当前会话里设置一次性延时提醒或 Cron 定时唤醒，让 Agent 到点自动继续干活。 | `/schedule "0 9 * * 1-5" 执行 git fetch 并汇总待审 PR` |
+| **`/automation`** | App | **为什么用**：和 `/schedule` 不同，它用于创建**长期独立的后台自动化任务**，并在桌面端 Automations 面板集中开关与管理。 | `/automation 每天早上 8 点半汇总项目待办与未解决 Issue` |
 
 <details>
 <summary><strong>📌 速查：<code>/boost</code>、<code>/swarm</code>、<code>/teamwork</code>、<code>/goal</code> 到底怎么选？</strong></summary>
@@ -211,7 +211,7 @@ pgrav create acc2 && pgrav launch acc2   # 或 pgrav web 打开网页控制台�
 | 命令 | 适用端 | 核心原理与实战技巧 |
 | :--- | :--- | :--- |
 | **`/btw`** `<query>` | App · CLI · IDE | **极实用却常被忽略的神命令**：在当前对话的**只读分支**里顺便回答一个旁支问题，**既不会打断主线任务，也不会把无关问答塞进主对话上下文**。例如：`/btw 刚才提到的 UserSession 接口定义在哪个文件？` |
-| **`/compact`** `[message]` | App · CLI | **为什么用：**对话太长后模型注意力会分散、速度变慢、Token 消耗变大。`/compact` 会把前文总结成一个检查点释放空间，还能在后面直接附带**保留重点与下一步指令**：`/compact 保留 API Schema 调研结论，接下来继续补写集成测试` |
+| **`/compact`** `[message]` | App · CLI | **为什么用**：对话太长后模型注意力会分散、速度变慢、Token 消耗变大。`/compact` 会把前文总结成一个检查点释放空间，还能在后面直接附带**保留重点与下一步指令**：`/compact 保留 API Schema 调研结论，接下来继续补写集成测试` |
 | **`/learn`** `[instruction]` | App · CLI · IDE | **让 Agent 越用越顺手的关键**：每次你在对话里纠正了 Agent 的习惯（比如“不要改无关注释”“本项目统一用 pnpm”），或者踩坑配好一套环境后，执行 `/learn` 让它生成可审阅的 Rule/Skill 提案，永久固化下来。 |
 | **`/generative_ui`** | App | 当纯文字不够直观时，让 Agent 在对话内或侧栏直接渲染交互式架构图、数据可视化或演示控件。 |
 | **`/agy-customizations`** | App · CLI · IDE | 加载官方定制规范，帮你编写或排查 Rules、Skills、Plugins、Hooks 与 MCP Server。 |
