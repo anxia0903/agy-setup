@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 444" width="1200" height="444" role="img" aria-label="Zero-Conflict Stack and Efficiency Workflow">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+  </defs>
+
+  <!-- Outer Container -->
+  <rect x="2" y="2" width="1196" height="440" rx="18" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Section 1 Header -->
+  <text x="40" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="700" letter-spacing="1.1" fill="#94A3B8">
+    01 · ZERO-CONFLICT ARCHITECTURE（零冲突四层架构）
+  </text>
+
+  <!-- 4 Architecture Cards (width 265, height 152, gap 20) -->
+  <!-- Card 1 -->
+  <g transform="translate(40, 62)">
+    <rect width="265" height="152" rx="12" fill="#131C31" stroke="#312E81" stroke-width="1.5" />
+    <rect x="18" y="18" width="84" height="22" rx="6" fill="#312E81" />
+    <text x="60" y="33" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#C7D2FE">CORE FLOW</text>
+    <text x="18" y="68" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">原生工作流内核</text>
+    <text x="18" y="94" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#A5B4FC">/grill-me · /plan</text>
+    <text x="18" y="114" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#A5B4FC">/btw · /compact · /learn</text>
+    <text x="18" y="136" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94A3B8">不装外部规划框架，零抢流</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(325, 62)">
+    <rect width="265" height="152" rx="12" fill="#131C31" stroke="#075985" stroke-width="1.5" />
+    <rect x="18" y="18" width="94" height="22" rx="6" fill="#0C4A6E" />
+    <text x="65" y="33" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#BAE6FD">KNOWLEDGE</text>
+    <text x="18" y="68" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">领域知识与文档</text>
+    <text x="18" y="94" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#7DD3FC">Context7 · ui-ux-pro-max</text>
+    <text x="18" y="114" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#7DD3FC">docx / pdf / pptx / xlsx</text>
+    <text x="18" y="136" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94A3B8">按需加载，不写时不占上下文</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(610, 62)">
+    <rect width="265" height="152" rx="12" fill="#131C31" stroke="#065F46" stroke-width="1.5" />
+    <rect x="18" y="18" width="96" height="22" rx="6" fill="#064E3B" />
+    <text x="66" y="33" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#A7F3D0">VERIFY &amp; QA</text>
+    <text x="18" y="68" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">浏览器实机与校验</text>
+    <text x="18" y="94" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#6EE7B7">Chrome DevTools · /browser</text>
+    <text x="18" y="114" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#6EE7B7">systematic-debugging (opt)</text>
+    <text x="18" y="136" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94A3B8">改完前端自动验收修 Bug</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(895, 62)">
+    <rect width="265" height="152" rx="12" fill="#131C31" stroke="#4C1D95" stroke-width="1.5" />
+    <rect x="18" y="18" width="96" height="22" rx="6" fill="#4C1D95" />
+    <text x="66" y="33" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#DDD6FE">CLIENT &amp; OPS</text>
+    <text x="18" y="68" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">桌面增强与多账号</text>
+    <text x="18" y="94" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#C4B5FD">Agy Powertools</text>
+    <text x="18" y="114" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#C4B5FD">ParaGravity (macOS opt)</text>
+    <text x="18" y="136" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94A3B8">中文 / 看板 / 分叉 / 一键切号</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="40" y1="242" x2="1160" y2="242" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Section 2 Header -->
+  <text x="40" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="700" letter-spacing="1.1" fill="#94A3B8">
+    02 · RECOMMENDED DAILY WORKFLOW（日常高频效率闭环）
+  </text>
+
+  <!-- 5 Equal Workflow Nodes (width 196, gap 35: 40, 271, 502, 733, 964 -> 964+196=1160) -->
+  <!-- Step 1 -->
+  <g transform="translate(40, 300)">
+    <rect width="196" height="106" rx="12" fill="#172033" stroke="#6366F1" stroke-width="1.5" />
+    <text x="16" y="28" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#818CF8">STEP 1 · 需求对齐</text>
+    <text x="16" y="57" font-family="'SF Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#F8FAFC">/grill-me</text>
+    <text x="16" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#CBD5E1">逐个提问消除需求模糊</text>
+  </g>
+
+  <line x1="240" y1="353" x2="265" y2="353" stroke="url(#lineGrad)" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 2 -->
+  <g transform="translate(271, 300)">
+    <rect width="196" height="106" rx="12" fill="#172033" stroke="#6366F1" stroke-width="1.5" />
+    <text x="16" y="28" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#818CF8">STEP 2 · 方案确认</text>
+    <text x="16" y="57" font-family="'SF Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#F8FAFC">/plan</text>
+    <text x="16" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#CBD5E1">先看代码再出实施计划</text>
+  </g>
+
+  <line x1="471" y1="353" x2="496" y2="353" stroke="url(#lineGrad)" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 3 -->
+  <g transform="translate(502, 300)">
+    <rect width="196" height="106" rx="12" fill="#172033" stroke="#0EA5E9" stroke-width="1.5" />
+    <text x="16" y="28" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">STEP 3 · 高质实现</text>
+    <text x="16" y="57" font-family="'SF Mono', Menlo, monospace" font-size="15" font-weight="700" fill="#F8FAFC">Skills + Context7</text>
+    <text x="16" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#CBD5E1">新文档 + 高审美 UI 编码</text>
+  </g>
+
+  <line x1="702" y1="353" x2="727" y2="353" stroke="url(#lineGrad)" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 4 -->
+  <g transform="translate(733, 300)">
+    <rect width="196" height="106" rx="12" fill="#172033" stroke="#10B981" stroke-width="1.5" />
+    <text x="16" y="28" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#34D399">STEP 4 · 实机验收</text>
+    <text x="16" y="57" font-family="'SF Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#F8FAFC">/browser</text>
+    <text x="16" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#CBD5E1">Chrome DevTools 自查修错</text>
+  </g>
+
+  <line x1="933" y1="353" x2="958" y2="353" stroke="url(#lineGrad)" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 5 -->
+  <g transform="translate(964, 300)">
+    <rect width="196" height="106" rx="12" fill="#172033" stroke="#10B981" stroke-width="1.5" />
+    <text x="16" y="28" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#34D399">STEP 5 · 经验沉淀</text>
+    <text x="16" y="57" font-family="'SF Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#F8FAFC">/learn</text>
+    <text x="16" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#CBD5E1">固化成项目 Rule / Skill</text>
+  </g>
+</svg>

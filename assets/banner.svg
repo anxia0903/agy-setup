@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Antigravity Setup and Efficiency Guide">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="78%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="22%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.55" />
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="2" y="2" width="1196" height="336" rx="22" fill="url(#bgGrad)" stroke="url(#strokeGrad)" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="336" rx="22" fill="url(#gridPattern)" />
+  <rect x="2" y="2" width="1196" height="336" rx="22" fill="url(#glowIndigo)" />
+  <rect x="2" y="2" width="1196" height="336" rx="22" fill="url(#glowCyan)" />
+
+  <!-- Right Minimal Geometric Emblem -->
+  <g transform="translate(970, 170)">
+    <circle cx="0" cy="0" r="108" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 6" />
+    <circle cx="0" cy="0" r="76" fill="#0F172A" fill-opacity="0.7" stroke="url(#accentGrad)" stroke-width="1.5" />
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#1E293B" fill-opacity="0.85" stroke="url(#accentGrad)" stroke-width="2" />
+    <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="url(#accentGrad)" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="0" cy="-76" r="5" fill="#818CF8" />
+    <circle cx="66" cy="38" r="5" fill="#38BDF8" />
+    <circle cx="-66" cy="38" r="5" fill="#34D399" />
+  </g>
+
+  <!-- Top Pill -->
+  <rect x="64" y="54" width="376" height="28" rx="14" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+  <circle cx="82" cy="68" r="4" fill="#34D399" />
+  <text x="96" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#CBD5E1">
+    CROSS-PLATFORM · ZERO-CONFLICT STACK
+  </text>
+
+  <!-- Main Heading -->
+  <text x="64" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+    Antigravity Setup Guide
+  </text>
+
+  <!-- Accent Underline -->
+  <rect x="64" y="158" width="120" height="4" rx="2" fill="url(#accentGrad)" />
+
+  <!-- Subtitle -->
+  <text x="64" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="500" fill="#CBD5E1">
+    Google Antigravity 跨平台效率配置 · / 斜杠命令实战 · 零冲突避坑清单
+  </text>
+
+  <!-- Bottom Feature Pills -->
+  <g transform="translate(64, 244)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="176" height="34" rx="9" fill="#172033" stroke="#2B3B59" stroke-width="1" />
+    <text x="88" y="22" text-anchor="middle" fill="#E2E8F0">macOS · Win · Linux</text>
+
+    <rect x="190" y="0" width="172" height="34" rx="9" fill="#172033" stroke="#2B3B59" stroke-width="1" />
+    <text x="276" y="22" text-anchor="middle" fill="#93C5FD">UI &amp; Doc Skills</text>
+
+    <rect x="376" y="0" width="166" height="34" rx="9" fill="#172033" stroke="#2B3B59" stroke-width="1" />
+    <text x="459" y="22" text-anchor="middle" fill="#A5B4FC">Agy Powertools</text>
+
+    <rect x="556" y="0" width="172" height="34" rx="9" fill="#172033" stroke="#2B3B59" stroke-width="1" />
+    <text x="642" y="22" text-anchor="middle" fill="#6EE7B7">/ Slash Workflows</text>
+  </g>
+</svg>
